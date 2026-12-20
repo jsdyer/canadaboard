@@ -39,3 +39,11 @@ After changes run tests and collect, commit and push. To refresh remotely use **
 ## Privacy
 
 Pins use `coolcode:canadaboard:pins` in local storage and persist on this device. The tool fetches only its same-origin snapshot. CSV/ICS exports are generated locally. Shared CoolCode metrics record aggregate opens, not pin choices. External official-source links leave the site only when opened.
+
+## Reading the charts
+
+Select an indicator in Jump to, then drag across its chart or use the arrow keys.
+The label below the line shows the selected observation and unit. Select the
+label to open the underlying table at that row. Missing observations remain
+unavailable. The time span affects the charts and tables. Download observations
+CSV retains all dates for the currently displayed indicators.
