@@ -18,7 +18,7 @@ Official documentation: [WDS](https://www.statcan.gc.ca/en/developers/wds), [Val
 
 ## Refresh, test and publish
 
-No keys are needed. Pages source must be GitHub Actions. `pages.yml` refreshes weekdays at22:47UTC and on manual dispatch; pushes test and publish the saved snapshot. Any failed source fetch/validation prevents publication and retains the existing site. The independent watchdog should check `data/snapshot.json` → `checked_at` with a4-day allowance for weekends/holidays. A separate schedule guard covers the workflow.
+No keys are needed. Pages source must be GitHub Actions. `pages.yml` refreshes weekdays at 22:47 UTC and on manual dispatch. Pushes test and publish the saved snapshot. Any failed source fetch/validation prevents publication and retains the existing site. The independent watchdog checks `checked_at` in `data/snapshot.json` with a four-day allowance for weekends and holidays. A separate schedule guard covers the workflow.
 
 ```sh
 python3 scripts/collect.py
